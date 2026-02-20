@@ -1,0 +1,363 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family:
+    system-ui,
+    -apple-system,
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.page-container {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  padding: 40px 20px;
+}
+
+.content-wrapper {
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.card {
+  background: white;
+  border-radius: 16px;
+  padding: 40px;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+}
+
+.title {
+  margin: 0 0 8px 0;
+  font-size: 32px;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.subtitle {
+  margin: 0 0 32px 0;
+  color: #666;
+  font-size: 14px;
+}
+
+.connect-section {
+  text-align: center;
+  padding: 40px 20px;
+  background: #f8f9fa;
+  border-radius: 12px;
+}
+
+.wallet-icon {
+  width: 64px;
+  height: 64px;
+  margin: 0 auto 20px;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 32px;
+}
+
+.connect-title {
+  margin: 0 0 12px 0;
+  font-size: 20px;
+}
+
+.connect-description {
+  margin: 0 0 24px 0;
+  color: #666;
+  font-size: 14px;
+}
+
+.btn-connect {
+  padding: 14px 32px;
+  font-size: 16px;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: 600;
+  transition:
+    transform 0.2s,
+    box-shadow 0.2s;
+  box-shadow: 0 4px 12px rgba(102, 126, 234, 0.4);
+}
+
+.btn-connect:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(102, 126, 234, 0.6);
+}
+
+.connected-container {
+  background: linear-gradient(135deg, #e8f5e9 0%, #c8e6c9 100%);
+  padding: 20px;
+  border-radius: 12px;
+  margin-bottom: 20px;
+}
+
+.connected-header {
+  display: flex;
+  align-items: center;
+  margin-bottom: 12px;
+}
+
+.check-icon {
+  font-size: 24px;
+  margin-right: 12px;
+}
+
+.connected-text-wrapper {
+  flex: 1;
+}
+
+.connected-text {
+  margin: 0;
+  font-size: 16px;
+  font-weight: 600;
+  color: #2e7d32;
+}
+
+.public-key-box {
+  background: white;
+  padding: 12px 16px;
+  border-radius: 8px;
+  font-family: monospace;
+  font-size: 14px;
+  color: #333;
+  word-break: break-all;
+}
+
+.balance-container {
+  background: linear-gradient(135deg, #e3f2fd 0%, #bbdefb 100%);
+  padding: 20px;
+  border-radius: 12px;
+  margin-bottom: 16px;
+  text-align: center;
+}
+
+.balance-label {
+  font-size: 14px;
+  color: #1565c0;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+.balance-amount {
+  font-size: 32px;
+  font-weight: 700;
+  color: #0d47a1;
+  font-family: monospace;
+}
+
+.balances-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+  margin-bottom: 16px;
+  overflow: visible;
+}
+
+.balance-card {
+  padding: 16px;
+  border-radius: 12px;
+  text-align: center;
+  transition: transform 0.2s;
+  overflow: visible;
+}
+
+.balance-card:hover {
+  transform: translateY(-2px);
+}
+
+.balance-card .balance-label {
+  font-size: 12px;
+  font-weight: 700;
+  margin-bottom: 8px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.balance-card .balance-amount {
+  font-size: 24px;
+  font-weight: 700;
+  font-family: monospace;
+  margin-bottom: 12px;
+}
+
+.balance-details {
+  font-size: 10px;
+  border-top: 1px solid rgba(0, 0, 0, 0.1);
+  padding-top: 8px;
+  margin-top: 8px;
+  overflow: visible;
+}
+
+.balance-detail-item {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 4px;
+  gap: 4px;
+  position: relative;
+}
+
+.balance-detail-label {
+  font-weight: 600;
+  opacity: 0.7;
+}
+
+.balance-detail-value {
+  font-family: monospace;
+  opacity: 0.8;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  cursor: pointer;
+  position: relative;
+}
+
+.balance-detail-value:hover::after {
+  content: attr(data-full);
+  position: absolute;
+  bottom: 100%;
+  right: 0;
+  background: rgba(0, 0, 0, 0.9);
+  color: white;
+  padding: 6px 10px;
+  border-radius: 6px;
+  font-size: 11px;
+  white-space: nowrap;
+  z-index: 1000;
+  margin-bottom: 4px;
+  pointer-events: none;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+}
+
+.balance-sol {
+  background: linear-gradient(135deg, #e8eaf6 0%, #c5cae9 100%);
+}
+
+.balance-sol .balance-label {
+  color: #3949ab;
+}
+
+.balance-sol .balance-amount {
+  color: #1a237e;
+}
+
+.balance-usdc {
+  background: linear-gradient(135deg, #e3f2fd 0%, #bbdefb 100%);
+}
+
+.balance-usdc .balance-label {
+  color: #1565c0;
+}
+
+.balance-usdc .balance-amount {
+  color: #0d47a1;
+}
+
+.balance-ktty {
+  background: linear-gradient(135deg, #fff3e0 0%, #ffe0b2 100%);
+}
+
+.balance-ktty .balance-label {
+  color: #e65100;
+}
+
+.balance-ktty .balance-amount {
+  color: #bf360c;
+}
+
+.balance-ecpc {
+  background: linear-gradient(135deg, #f3e5f5 0%, #e1bee7 100%);
+}
+
+.balance-ecpc .balance-label {
+  color: #6a1b9a;
+}
+
+.balance-ecpc .balance-amount {
+  color: #4a148c;
+}
+
+/* Default styles for any other tokens */
+.balance-card:not(.balance-sol):not(.balance-usdc):not(.balance-ktty):not(
+    .balance-ecpc
+  ) {
+  background: linear-gradient(135deg, #f5f5f5 0%, #e0e0e0 100%);
+}
+
+.balance-card:not(.balance-sol):not(.balance-usdc):not(.balance-ktty):not(
+    .balance-ecpc
+  )
+  .balance-label {
+  color: #424242;
+}
+
+.balance-card:not(.balance-sol):not(.balance-usdc):not(.balance-ktty):not(
+    .balance-ecpc
+  )
+  .balance-amount {
+  color: #212121;
+}
+
+.btn-check-balance {
+  width: 100%;
+  padding: 14px 32px;
+  font-size: 16px;
+  background: linear-gradient(135deg, #2196f3 0%, #1976d2 100%);
+  color: white;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: all 0.2s;
+  margin-bottom: 12px;
+  box-shadow: 0 4px 12px rgba(33, 150, 243, 0.4);
+}
+
+.btn-check-balance:hover:not(:disabled) {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(33, 150, 243, 0.6);
+}
+
+.btn-check-balance:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.btn-disconnect {
+  width: 100%;
+  padding: 14px 32px;
+  font-size: 16px;
+  background: white;
+  color: #d32f2f;
+  border: 2px solid #d32f2f;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: all 0.2s;
+}
+
+.btn-disconnect:hover {
+  background: #d32f2f;
+  color: white;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(211, 47, 47, 0.4);
+}
+
+.footer {
+  text-align: center;
+  margin-top: 24px;
+  color: rgba(255, 255, 255, 0.8);
+  font-size: 14px;
+}

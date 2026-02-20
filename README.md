@@ -13,29 +13,31 @@ A simple web app for sending SPL tokens on Solana blockchain (Devnet).
 
 <table>
   <tr>
-    <td width="33%">
+    <td width="50%">
       <img src="docs/landing-page.png" alt="Landing Page" width="100%"/>
       <p align="center"><b>Landing Page</b></p>
     </td>
-    <td width="33%">
+    <td width="50%">
       <img src="docs/dashboard.png" alt="Dashboard" width="100%"/>
       <p align="center"><b>Dashboard</b></p>
     </td>
-    <td width="33%">
+  </tr>
+  <tr>
+    <td width="50%">
       <img src="docs/check-balances.png" alt="Check Balances" width="100%"/>
       <p align="center"><b>Check Balances</b></p>
     </td>
+    <td width="50%">
+      <img src="docs/payment.png" alt="Payment Modal" width="100%"/>
+      <p align="center"><b>Make Payment</b></p>
+    </td>
   </tr>
   <tr>
-    <td width="33%">
-      <img src="docs/payment.png" alt="Payment Modal" width="100%"/>
-      <p align="center"><b>Payment Modal</b></p>
-    </td>
-    <td width="33%">
+    <td width="50%">
       <img src="docs/payment-signing.png" alt="Payment Signing" width="100%"/>
       <p align="center"><b>Payment Signing</b></p>
     </td>
-    <td width="33%">
+    <td width="50%">
       <img src="docs/payment-completed.png" alt="Payment Completed" width="100%"/>
       <p align="center"><b>Payment Completed</b></p>
     </td>
